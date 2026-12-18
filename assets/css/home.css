@@ -230,7 +230,7 @@ h2 {
 }
 
 .thirdarticle {
-    background-image: url(/assets/images/imagefour.jpg);
+    background-image: url(../images/imagefour.jpg);
     width: 1250px;
     height: 600px;
 
@@ -276,7 +276,7 @@ h2 {
 }
 
 .articlefour {
-    background-image: url(/assets/images/imagesix.png);
+    background-image: url(../images/imagesix.png);
     width: 1250px;
     height: 528px;
     padding-bottom: 0px;
