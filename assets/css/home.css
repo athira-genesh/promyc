@@ -1,0 +1,433 @@
+*:active{
+    color: green;
+    
+}
+
+
+body{
+   width: 100%;
+   border-radius:border-box;
+   margin:0%;
+   padding: 0%;
+   overflow-x: hidden;
+ 
+}
+.banner {
+    background-image: url(/assets/images/homepage\ imae.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1250px;
+    height: 575px;
+    position: relative;
+}
+
+.banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1;
+    pointer-events: none;
+}
+
+.promyc {
+    padding-left: 180px;
+    padding-top: 17.95px;
+    position: relative;
+    z-index: 2;
+
+}
+
+nav {
+
+    padding-left: 500px;
+    margin-top: -60px;
+    position: relative;
+    z-index: 2;
+
+
+}
+
+.nav {
+    display: inline-block;
+    color: white;
+    padding-left: 30px;
+
+
+
+}
+
+h1 {
+    font-family: "Permanent Marker", cursive;
+    
+    font-size: 55px;
+    letter-spacing: 2%;
+    color: white;
+    position: relative;
+    z-index: 2;
+    padding-left: 300px;
+    padding-top: 180px;
+
+}
+
+p {
+    padding-left: 510px;
+    margin-top: -30px;
+    color: white;
+    position: relative;
+    z-index: 1;
+    line-height: 160%;
+    font-weight: 700;
+    font-size: 16px;
+
+}
+
+.divtwo {
+    background-color: white;
+    width: 1250px;
+    height: 300px;
+  
+
+
+}
+
+h2 {
+    font-weight: 700px;
+    font-size: 50px;
+    line-height: 140%;
+    padding-left: 290px;
+    padding-top: 40px;
+
+}
+
+.p2 {
+    color: black;
+    padding-left: 200px;
+    font-weight: 50px;
+    font-size: 15px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-indent: 30px;
+}
+
+.firstarticle {
+    display: flex;
+    width: 1250px;
+    height: 528px;
+  
+}
+
+.black {
+    background-color: black;
+    width: 625px;
+    height: 528px;
+
+
+}
+
+.text5 {
+    font-weight: 700px;
+    font-size: 40px;
+    line-height: 140%;
+    padding-left: 100px;
+    font-style: oblique;
+}
+
+.text6 {
+    font-weight: 300px;
+    font-size: 12px;
+    line-height: 150%;
+    padding-left: 100px;
+
+
+}
+
+.p4 {
+    display: inline-block;
+    padding-left: 120px;
+    color: black;
+}
+
+.nutrition {
+    background-color: rgb(248, 239, 227);
+    width: 1250px;
+    height: 528px;
+   
+
+}
+
+.text7 {
+    padding-top: 100px;
+    padding-left: 250px;
+
+}
+
+.text8 {
+    color: black;
+    padding-top: 10px;
+    padding-left: 150px;
+
+
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 60px;
+    gap: 20px;
+    text-align: center;
+}
+
+.items {
+    text-align: center;
+    width: 25%;
+}
+
+.items h3 {
+    font-size: 17px;
+    padding-bottom: 15px;
+}
+
+.items p {
+    font-size: 13px;
+    color: #444;
+    text-align: center;
+    line-height: 20px;
+    margin: 0%;
+}
+
+
+
+#whiteimge {
+    display: flex;
+    width: 1250px;
+    height: 528px;
+}
+
+.white {
+    width: 625px;
+    height: 528px;
+}
+
+.text9 {
+    font-weight: 700px;
+    font-size: 32px;
+    line-height: 140%;
+    padding-left: 60px;
+    padding-top: 100px;
+
+}
+
+.p5 {
+    color: black;
+    font-weight: 400px;
+    font-size: 17px;
+    line-height: 150%;
+    padding-left: 60px;
+
+
+}
+
+.thirdarticle {
+    background-image: url(/assets/images/imagefour.jpg);
+    width: 1250px;
+    height: 600px;
+
+}
+
+.advatages {
+    padding-top: 50px;
+    padding-left: 200px;
+}
+
+.advatagesp {
+    color: black;
+
+    padding-left: 400px;
+}
+
+.article3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    justify-content: space-around;
+    align-items: center;
+
+    gap: 20px;
+    text-align: center;
+}
+
+.articleimg5 {
+    width: 55px;
+    height: 55px;
+}
+
+.blackimage {
+    display: flex;
+}
+
+#colour {
+    color: white;
+}
+
+#black {
+    background-color: rgb(32, 30, 30);
+}
+
+.articlefour {
+    background-image: url(/assets/images/imagesix.png);
+    width: 1250px;
+    height: 528px;
+    padding-bottom: 0px;
+}
+
+.articlefour h2 {
+    padding-left: 100px;
+    padding-top: 100px;
+}
+
+.articlefour p {
+    color: #000;
+    padding-left: 310px;
+    font-size: medium;
+}
+
+.imggruop {
+    display: flex;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 60px;
+    gap: 20px;
+    text-align: center;
+
+}
+
+.section {
+    display: flex;
+    width: 1250px;
+    height: 500px;
+
+}
+
+.make {
+    width: 625px;
+    height: 500px;
+
+}
+
+.make h2 {
+    padding-left: 50px;
+    font-size: 35px;
+    padding-top: 60px;
+
+}
+
+.fat {
+    padding-left: 50px;
+}
+
+.product {
+    width: 1250px;
+    height: 1000px;
+    background-color: #F8F2E7;
+}
+
+.product h2 {
+    padding-top: 40px;
+}
+
+.product p {
+    padding-left: 250px;
+   padding-bottom: 30px;
+   color:black;
+   font-weight: 10px;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+    padding-left: 150px;
+}
+
+.burger {
+    width: 300px;
+    height: 350px;
+    background-color: white;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.burger h3 {
+    padding-bottom: 10px;
+
+}
+
+.true {
+    padding-top: -20px;
+}
+
+.proimg {
+    padding-left: 30px;
+   
+
+}
+.downcards{
+    display: flex;
+    gap: 30px;
+    padding-left: 300px;
+    padding-top: 40px;
+}
+.future{
+    width: 1250px;
+    height: 500px;
+    display: flex;
+  
+   
+}
+.sideimg{
+  
+    padding-left: 250px;
+    padding-top: 170px;
+
+}
+.sidetxt{
+    width: 700px;
+    height: 500px;
+    
+    
+}
+.sidetxt h1{
+    color: #000;
+    font-size: 30px;
+    padding-left: 20px;
+    padding-top: 100px;
+
+
+}
+.are{
+    padding-left: 20px;
+}
+.button{
+    width: 153px;
+    height: 46px;
+    border-radius: 40px;
+    background-color: transparent;
+   margin-top: 40px;
+   margin-left: 20px;
+    
+}
+.footer{
+    width: 1250px;
+    height: 500px;
+    background-color: black;
+}
+.square{
+     padding-left:250px;
+    padding-top: 300px;
+
+   
+   
+    
+}
