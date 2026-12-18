@@ -13,7 +13,7 @@ body{
  
 }
 .banner {
-    background-image: url(/assets/images/homepage\ imae.jpg);
+    background-image: url(assets/images/homepage\ imae.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     width: 1250px;
